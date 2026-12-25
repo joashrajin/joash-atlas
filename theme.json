@@ -1,0 +1,11 @@
+{
+	"$schema": "https://schemas.wp.org/wp/6.9/theme.json",
+	"version": 3,
+	"customTemplates": [
+		{
+			"name": "page-spotted",
+			"title": "Spotted (photo index)",
+			"postTypes": [ "page" ]
+		}
+	]
+}

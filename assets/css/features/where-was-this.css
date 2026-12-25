@@ -1,0 +1,22 @@
+/* Where was this? The photo game on the 404 page. Nothing moves. */
+.where{max-width:42rem;margin-top:var(--s6)}
+.where__title{margin:0 0 1.25rem;font-size:var(--xl)}
+.where__frame{margin:0 8px 8px 0;aspect-ratio:4/3}
+.where__frame img{display:block;box-sizing:border-box;width:100%;height:auto;aspect-ratio:4/3;object-fit:cover;border:3px solid var(--ink);background:var(--p2);box-shadow:var(--wp--preset--shadow--offset-ochre)}
+.where__options{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:.6rem;margin:1.25rem 0 0;padding:0;list-style:none}
+.where__opt{display:flex;box-sizing:border-box;align-items:center;justify-content:center;gap:.5em;width:100%;min-height:48px;padding:.6rem 1rem;border:2px solid var(--ink);border-radius:0;background:var(--paper);color:var(--ink);font:700 1rem/1.15 var(--slab);text-align:center;text-decoration:none;cursor:pointer}
+.where__opt:hover:not(:disabled){background:var(--p2);color:var(--ink)}
+.where__opt:disabled{cursor:default;color:var(--soft)}
+.where__opt.is-right{background:var(--ink);color:var(--paper)}
+.where__opt.is-wrong{color:var(--soft);text-decoration:line-through;text-decoration-thickness:2px}
+.where__mark{font-family:var(--mono)}
+.where__result{margin:1rem 0 0;font-size:var(--sm)}
+.where__sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+.where__after{display:flex;flex-wrap:wrap;align-items:center;gap:.75rem 1.5rem;margin-top:1rem}
+.where__after[hidden]{display:none}
+.where__read{display:inline-flex;align-items:center;min-height:44px;font:700 1rem/1 var(--slab)}
+.where__next{margin:0}
+.where__tally{margin-left:auto;font:500 var(--xs)/1 var(--mono);color:var(--soft)}
+@media (max-width:600px){
+.where__options{grid-template-columns:1fr}
+}

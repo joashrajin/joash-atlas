@@ -1,0 +1,32 @@
+/* GitHub heat map (footer). Loaded only on pages that show it. */
+.gh-heatmap{margin-top:var(--s6)}
+.gh-heatmap__link{display:block;max-width:32rem;color:inherit;text-decoration:none;container-type:inline-size}
+/* The full year when it fits with 8px squares. In narrower spaces only the most recent weeks show,
+   cropped on a week boundary: the SVG is sized so exactly --show weeks fill the width, and the older ones are clipped. */
+.gh-heatmap__map{display:flex;justify-content:flex-end;overflow:hidden;overflow:clip}
+.gh-heatmap__map svg{flex:none;display:block;width:100%;height:auto}
+.gh-heatmap path{color:#2A2520}
+.gh-heatmap .l1{color:#23415E}
+.gh-heatmap .l2{color:#2F639A}
+.gh-heatmap .l3{color:#4F8CC6}
+.gh-heatmap .l4{color:#7DB4E0}
+.gh-heatmap__line{display:flex;flex-wrap:wrap;gap:0 .75em;margin-top:.6rem;font:400 var(--xs)/1.5 var(--mono);color:color-mix(in srgb,var(--paper) 75%,var(--ink))}
+.gh-heatmap__name{color:var(--paper);font-weight:600;text-decoration:underline 2px transparent;text-underline-offset:.2em}
+.gh-heatmap__link:is(:hover,:focus-visible) .gh-heatmap__name{text-decoration-color:var(--sky)}
+.gh-heatmap__link:is(:hover,:focus-visible) svg{filter:brightness(1.25)}
+@container (max-width:509px){
+.gh-heatmap__map svg{--show:40;width:calc(100cqi * (var(--weeks,53) * 12 - 2) / (var(--show) * 12))}
+}
+@container (max-width:419px){
+.gh-heatmap__map svg{--show:32}
+}
+@container (max-width:339px){
+.gh-heatmap__map svg{--show:26}
+}
+@media (prefers-reduced-motion:no-preference){
+.gh-heatmap__map svg{transition:filter .2s ease-out}
+@supports (animation-timeline:view()){
+.gh-heatmap__map{animation:gh-wipe linear both;animation-timeline:view();animation-range:entry 0% entry 100%}
+}
+}
+@keyframes gh-wipe{from{clip-path:inset(0 100% 0 0)}to{clip-path:inset(0)}}

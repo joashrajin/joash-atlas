@@ -1,0 +1,27 @@
+<!-- wp:template-part {"slug":"header","tagName":"header","className":"site-header-part"} /-->
+
+<!-- wp:group {"tagName":"main","className":"site-main","layout":{"type":"constrained"}} -->
+<main class="wp-block-group site-main"><!-- wp:group {"align":"wide","className":"archive-head not-found","layout":{"type":"default"}} -->
+<div class="wp-block-group alignwide archive-head not-found"><!-- wp:pattern {"slug":"joash-atlas/404-content"} /-->
+
+<!-- wp:pattern {"slug":"joash-atlas/where-was-this"} /--></div>
+<!-- /wp:group -->
+
+<!-- wp:group {"align":"wide","className":"section-head","layout":{"type":"flex","flexWrap":"wrap","justifyContent":"space-between","verticalAlignment":"bottom"}} -->
+<div class="wp-block-group alignwide section-head"><!-- wp:heading -->
+<h2 class="wp-block-heading">Recent posts</h2>
+<!-- /wp:heading --></div>
+<!-- /wp:group -->
+
+<!-- wp:query {"queryId":91,"query":{"perPage":3,"pages":0,"offset":0,"postType":"post","order":"desc","orderBy":"date","author":"","search":"","exclude":[],"sticky":"ignore","inherit":false},"align":"wide"} -->
+<div class="wp-block-query alignwide"><!-- wp:post-template {"className":"cards","layout":{"type":"grid","columnCount":3}} -->
+<!-- wp:post-featured-image {"isLink":true,"aspectRatio":"3/2","sizeSlug":"medium_large","className":"card-photo"} /-->
+
+<!-- wp:post-title {"level":3,"isLink":true,"fontSize":"large"} /-->
+
+<!-- wp:post-date {"format":"j M Y"} /-->
+<!-- /wp:post-template --></div>
+<!-- /wp:query --></main>
+<!-- /wp:group -->
+
+<!-- wp:template-part {"slug":"footer","tagName":"footer"} /-->
